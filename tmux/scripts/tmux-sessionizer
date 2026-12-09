@@ -55,7 +55,7 @@ start_or_attach() {
 
 
 if [[ $# -eq 1 ]]; then
-    selected=$1 
+    selected=$1
     result=$(ls -a ~/.config/tmux/sessions | grep -w $selected)
     if [[ -n "$result" ]]; then
         start_custom_or_attach $selected
@@ -63,13 +63,13 @@ if [[ $# -eq 1 ]]; then
     fi
 else
     selected=""
-fi 
+fi
 
 sessions_dir=~/.config/tmux/sessions
 
-selected=$( { 
+selected=$( {
 fd --type f --base-directory $sessions_dir
-fd --type d --base-directory $HOME --search-path $XDG_CONFIG_HOME --search-path ~/projects --search-path ~/studium --search-path ~/shk-leser --search-path ~/life --search-path ~/phd
+fd --type d --base-directory $HOME --search-path $XDG_CONFIG_HOME --search-path ~/projects --search-path ~/life --search-path ~/phd
 } | fzf -q "$selected" )
 
 if [[ -z "$selected" ]]; then

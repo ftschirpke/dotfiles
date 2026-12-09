@@ -4,7 +4,6 @@
       "Edit",
       "Write",
       "Read",
-      "Bash",
       "Bash"
     ],
     "deny": [
@@ -16,7 +15,6 @@
     "blockReadsOutsideWorkingDirectories": true,
     "additionalDirectories": []
   },
-  "advisorModel": "fable",
   "pluginConfigs": {
     "cc-plugin-agents-md@builtin": {
       "options": {
@@ -28,5 +26,6 @@
   "editorMode": "vim",
   "preferredNotifChannel": "auto",
   "autoCompactEnabled": true,
-  "idleCompaction": true
+  "idleCompaction": true,
+  "advisorModel": "fable"
 }
