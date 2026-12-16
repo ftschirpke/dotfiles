@@ -13,8 +13,14 @@
     ],
     "defaultMode": "dontAsk",
     "blockReadsOutsideWorkingDirectories": true,
-    "additionalDirectories": []
+    "additionalDirectories": [
+      "~/fmt/claude-reproducibility"
+    ]
   },
+  "enabledPlugins": {
+    "mattpocock-skills@claude-plugins-official": true
+  },
+  "advisorModel": "fable",
   "pluginConfigs": {
     "cc-plugin-agents-md@builtin": {
       "options": {
@@ -27,5 +33,36 @@
   "preferredNotifChannel": "auto",
   "autoCompactEnabled": true,
   "idleCompaction": true,
-  "advisorModel": "fable"
+  "modelSettings": {
+    "claude-fable-5-2": {
+      "autoCompactWindow": "auto"
+    },
+    "claude-opus-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-sonnet-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-haiku-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5-1": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-sonnet-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-4-8": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-4-7": {
+      "autoCompactWindow": 1000000
+    }
+  }
 }
