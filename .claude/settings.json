@@ -13,7 +13,14 @@
     ],
     "defaultMode": "dontAsk",
     "blockReadsOutsideWorkingDirectories": true,
-    "additionalDirectories": []
+    "additionalDirectories": [
+      "~/fmt/claude-reproducibility"
+    ]
+  },
+  "enabledPlugins": {
+    "mattpocock-skills@claude-plugins-official": true
+  },
+  "editorMode": "vim",
   },
   "sandbox": {
     "enabled": true,
