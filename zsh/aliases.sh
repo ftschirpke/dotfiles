@@ -27,3 +27,5 @@ alias l="ls -lisah"
 
 alias ts="tmux-sessionizer"
 alias eval-keys=". ~/.config/zsh/evaluate_keys.sh"
+
+alias vimdiff="nvim -c DiffviewOpen"

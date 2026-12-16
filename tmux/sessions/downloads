@@ -2,6 +2,6 @@
 
 name=$(basename "$0")
 echo "Starting tmux session $name"
-tmux new-session -d -s $name -n "bash" -c ~
+tmux new-session -d -s $name -n "bash" -c ~/Downloads
 
 tmux_switch_session $name

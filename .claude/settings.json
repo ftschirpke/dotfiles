@@ -1,15 +1,9 @@
 {
-  "sandbox": {
-    "enabled": true,
-    "autoAllowBashIfSandboxed": true,
-    "allowUnsandboxedCommands": false
-  },
   "permissions": {
     "allow": [
       "Edit",
       "Write",
       "Read",
-      "Bash",
       "Bash"
     ],
     "deny": [
@@ -20,6 +14,11 @@
     "defaultMode": "dontAsk",
     "blockReadsOutsideWorkingDirectories": true,
     "additionalDirectories": []
+  },
+  "sandbox": {
+    "enabled": true,
+    "autoAllowBashIfSandboxed": true,
+    "allowUnsandboxedCommands": false
   },
   "advisorModel": "fable",
   "pluginConfigs": {
@@ -32,5 +31,10 @@
   "theme": "dark",
   "preferredNotifChannel": "auto",
   "autoCompactEnabled": true,
-  "idleCompaction": true
+  "idleCompaction": true,
+  "modelSettings": {
+    "claude-fable-5-2": {
+      "effortLevel": "high"
+    }
+  }
 }

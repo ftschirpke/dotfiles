@@ -24,7 +24,7 @@ vim.opt.scrolloff = 10
 
 vim.opt.updatetime = 50
 
-vim.opt.colorcolumn = "120"
+vim.opt.colorcolumn = "80,120"
 
 vim.g.mapleader = " "
 
