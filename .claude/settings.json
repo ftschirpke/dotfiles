@@ -21,25 +21,20 @@
     "mattpocock-skills@claude-plugins-official": true
   },
   "editorMode": "vim",
-  },
   "sandbox": {
     "enabled": true,
     "autoAllowBashIfSandboxed": true,
     "allowUnsandboxedCommands": false
   },
-  "advisorModel": "fable",
-  "pluginConfigs": {
-    "cc-plugin-agents-md@builtin": {
-      "options": {
-        "instructionFiles": "claude-md-or-agents-md"
-      }
-    }
-  },
+  "pluginConfigs": {},
   "theme": "dark",
   "preferredNotifChannel": "auto",
   "autoCompactEnabled": true,
   "idleCompaction": true,
   "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "high"
+    }
     "claude-fable-5-2": {
       "effortLevel": "high"
     }

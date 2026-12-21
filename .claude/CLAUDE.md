@@ -1,4 +1,4 @@
-
+# Claude Instructions
 
 ## Be brief!
 
@@ -35,6 +35,17 @@ In that directory keep copies or information about and in the following situatio
 If decision logs or design documents grow quickly and maybe excessively, try to compact them and remove redundant
 or reverted things in large and only leave smaller comments on the reason for the revert and/or the original removed
 thing.
+
+## When approaching new things, Q&A me
+
+When you (and me) design, implement, re-implement any new features or
+try to make bigger deicisions in any kind of other way like for example
+paper research, use the "qa-me" skill to properly ask me for decisions.
+
+## When approaching Ginkgo, use local AGENTS.md, skills, and skill
+
+When developing or designing for the Ginkgo library, look at both the
+repo-internal AGENTS.md and skills, and at my "ginkgo" skill.
 
 ## Remove claudisms from documents
 
