@@ -163,7 +163,9 @@ Check https://typst.app/universe/package/lovelace/ for the current version befor
 ## Theming
 
 Ask me if the work is for TUM or representing it, use the TUM slide template
-in the `tum-template` directory here.
+in the `tum-template` directory here including the following files:
+`presentation.typ`, `tum-logo-white.svg`, `tum-logo.svg`, `tum-theme.typ`.
+
 Otherwise, look at the following defaults from one of my talks and
 adjust/change them accordingly. Keep updating the package versions though.
 ```typst
