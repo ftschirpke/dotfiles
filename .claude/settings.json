@@ -20,23 +20,22 @@
   "enabledPlugins": {
     "mattpocock-skills@claude-plugins-official": true
   },
-  "editorMode": "vim",
   "sandbox": {
     "enabled": true,
     "autoAllowBashIfSandboxed": true,
     "allowUnsandboxedCommands": false
   },
-  "pluginConfigs": {},
-  "theme": "dark",
-  "preferredNotifChannel": "auto",
-  "autoCompactEnabled": true,
-  "idleCompaction": true,
   "modelSettings": {
     "claude-opus-5-5": {
       "effortLevel": "high"
-    }
+    },
     "claude-fable-5-2": {
       "effortLevel": "high"
     }
-  }
+  },
+  "theme": "dark",
+  "editorMode": "vim",
+  "preferredNotifChannel": "auto",
+  "autoCompactEnabled": true,
+  "idleCompaction": true
 }

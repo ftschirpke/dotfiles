@@ -47,6 +47,14 @@ paper research, use the "qa-me" skill to properly ask me for decisions.
 When developing or designing for the Ginkgo library, look at both the
 repo-internal AGENTS.md and skills, and at my "ginkgo" skill.
 
+## When reviewing PRs or implementing issues, specify first
+
+When we review (other people's) PR branches or implement issues,
+I first want to learn from you and/or discuss with you exactly what the problem
+that is supposed to be fixed is exactly about.
+That means specifiying exactly the issue, affected parts of the code/project,
+and what could also be affected or require similar changes.
+
 ## Remove claudisms from documents
 
 When writing, foremost in comments but especially documents, do not use claudisms, or if you find them, remove them,
