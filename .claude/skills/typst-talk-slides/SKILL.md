@@ -162,9 +162,23 @@ Check https://typst.app/universe/package/lovelace/ for the current version befor
 
 ## Theming
 
+### Colors
+
+Try to use the colorblind-friendy colors:
+```typst
+#let better-red = rgb("#D81B60")
+#let better-blue = rgb("#1E88E5")
+#let better-yellow = rgb("#FFC107")
+#let better-green = rgb("#004D40")
+```
+
+### Templates
+
 Ask me if the work is for TUM or representing it, use the TUM slide template
 in the `tum-template` directory here including the following files:
 `presentation.typ`, `tum-logo-white.svg`, `tum-logo.svg`, `tum-theme.typ`.
+With the TUM template, use `tum-blue` instead of `better-blue`, and the other `better-...` colors for figures and
+highlighted table cells. Do not combine `tum-green` and `tum-orange`. Use `better-yellow` only as a fill, never for text.
 
 Otherwise, look at the following defaults from one of my talks and
 adjust/change them accordingly. Keep updating the package versions though.
@@ -208,14 +222,6 @@ adjust/change them accordingly. Keep updating the package versions though.
     neutral-darkest: rgb("#23373b"),
   ),
 )
-```
-
-Try to use the colorblind-friendy colors:
-```typst
-#let better-red = rgb("#D81B60")
-#let better-blue = rgb("#1E88E5")
-#let better-yellow = rgb("#FFC107")
-#let better-green = rgb("#004D40")
 ```
 
 The theme changes often. Write slides so a theme swap touches only the preamble.

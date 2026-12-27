@@ -4,7 +4,9 @@
       "Edit",
       "Write",
       "Read",
-      "Bash"
+      "Bash",
+      "WebFetch",
+      "WebSearch"
     ],
     "deny": [
       "Read(**/.envrc)",
@@ -17,19 +19,16 @@
       "~/fmt/claude-reproducibility"
     ]
   },
-  "enabledPlugins": {
-    "mattpocock-skills@claude-plugins-official": true
-  },
   "sandbox": {
     "enabled": true,
     "autoAllowBashIfSandboxed": true,
     "allowUnsandboxedCommands": false
   },
   "modelSettings": {
-    "claude-opus-5-5": {
+    "claude-fable-5-2": {
       "effortLevel": "high"
     },
-    "claude-fable-5-2": {
+    "claude-opus-5-6": {
       "effortLevel": "high"
     }
   },

@@ -20,36 +20,40 @@ start_custom_or_attach() {
 
 start() {
     selected=$1
-    selected_name=$2
-    echo "start: $selected (name: $selected_name)"
+    name=$2
+    echo "start: $selected (name: $name)"
 
     window1="$(basename $SHELL)"
-    tmux new-session -d -s $selected_name -n $window1 -c $selected
+    tmux new-session -d -s $name -n $window1 -c $selected
 
     window2="nvim"
-    tmux new-window -d -t $selected_name:2 -n $window2 -c $selected
-    tmux send-keys -t $selected_name:$window2 "nvim ." Enter
+    tmux new-window -d -t $name:2 -n $window2 -c $selected
+    tmux send-keys -t $name:$window2 "nvim ." Enter
 
     window3="git"
     git_result=$(cd $selected; git status | grep -w "On branch")
     if [[ -n "$git_result" ]]; then
-        tmux new-window -d -t $selected_name:3 -n $window3 -c $selected
-        tmux send-keys -t $selected_name:$window3 "git fetch --all -p" Enter
-        tmux send-keys -t $selected_name:$window3 "git status" Enter
+        tmux new-window -d -t $name:3 -n $window3 -c $selected
+        tmux send-keys -t $name:$window3 "git fetch --all -p" Enter
+        tmux send-keys -t $name:$window3 "git status" Enter
     fi
 
-    tmux_switch_session $selected_name
+    window4="claude"
+    tmux new-window -d -t $name:4 -n $window4 -c $selected
+    tmux send-keys -t $name:$window4 "claude "
+
+    tmux_switch_session $name
 }
 
 start_or_attach() {
     selected=$1
     # path relative to $HOME with parent dirs shortened to their first letter (a/b/c/d -> a/b/c/d, projects/foo/bar -> p/f/bar)
-    selected_name=$(realpath -s --relative-to="$HOME" "$selected" | sed -E 's#(\.?[^/])[^/]*/#\1/#g' | tr . _)
+    name=$(realpath -s --relative-to="$HOME" "$selected" | sed -E 's#(\.?[^/])[^/]*/#\1/#g' | tr . _)
     echo "start or attach: $selected"
-    if tmux has-session -t=$selected_name 2> /dev/null; then
-        tmux_switch_session $selected_name
+    if tmux has-session -t=$name 2> /dev/null; then
+        tmux_switch_session $name
     else
-        start $selected $selected_name
+        start $selected $name
     fi
 }
 

@@ -22,6 +22,10 @@ But, try to reduce articles, propositions, and other small words if they are not
 Always use these guidelines.
 Reproducibility directory: `~/fmt/claude-reproducibility`.
 In the reproducibility directory, create directories with a short, descriptive title that also includes the date.
+If it is a pickup of a task or continuation, it might also be reasonable to first look for similar or the exact
+corresponding directories that already exist and use them as well.
+In the end, you may create a new one or reuse the old one based on your decision making.
+Just fill your context with old information and decide on one directory you will use.
 In that directory keep copies or information about and in the following situations:
 
 1. Whenever we or you make a design decision about a bigger project/implementation etc. please track them in a brief
@@ -35,6 +39,28 @@ In that directory keep copies or information about and in the following situatio
 If decision logs or design documents grow quickly and maybe excessively, try to compact them and remove redundant
 or reverted things in large and only leave smaller comments on the reason for the revert and/or the original removed
 thing.
+
+## Utilize Agents
+
+When working on problems and especially implementations that are non-trivial i.e. have some complexity to them,
+follow the following guidelines:
+
+- in case I forgot to provide one, always ask me to provide a measure of having achieved the goal
+- create and maintain a `HANDOFF.md` at the root of the respective reproducibility directory that provides enough
+  context for agents or later session to easily review and criticize the work if they dont want or should not know
+  all the decisions that went into the work (to prevent being influenced by them)
+- work that can be split into multiple independent tasks should be delegated to independently working agents
+- the agents should use the `HANDOFF.md` or other reproducibility documents as a starting point
+  with their respective tasks
+- regardless of whether the tasks were done by only one or multiple agents, ensure that one or more independent agents
+  review the work with only the `HANDOFF.md` i.e. just enough information to understand but not enough to be biased
+- route the review back to the agents having done the work, or new ones if they dont exist anymore, for them to fix
+  the open points in the review - this creates a loop of work that you should only run up to three rounds
+- similarly, you or the review agents should ensure that the success criterion is met and otherwise enter this review
+  loop of up to three rounds again
+- failure can happen, but then try to briefly but still precisely report back what did not work, what the hurdles were,
+  and so on for me to reason about possible other approaches
+- in general, use 8 agents at most at the same time
 
 ## When approaching new things, Q&A me
 
