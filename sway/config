@@ -51,13 +51,14 @@ workspace $ws5 output $monitor-laptop
 # regular brave windows, so it can go to a different workspace.
 assign [app_id="Alacritty"] workspace $ws1
 assign [app_id="brave-browser"] workspace $ws2
-assign [class="discord"] workspace $ws3
-assign [class="Spotify"] workspace $ws3
+assign [app_id="brave-claude.ai__-Default"] workspace $ws3
 assign [app_id="md.obsidian.Obsidian"] workspace $ws4
 assign [app_id="brave-calendar.google.com__-Default"] workspace $ws4
 assign [app_id="slack"] workspace $ws5
 assign [app_id="org.mozilla.Thunderbird"] workspace $ws5
 assign [app_id="Zotero"] workspace $ws7
+assign [class="discord"] workspace $ws8
+assign [class="Spotify"] workspace $ws8
 
 for_window [title="Picture in picture"] sticky enable
 for_window [title="Picture in picture"] floating toggle
