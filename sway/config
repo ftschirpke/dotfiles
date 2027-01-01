@@ -57,6 +57,7 @@ assign [app_id="brave-calendar.google.com__-Default"] workspace $ws4
 assign [app_id="slack"] workspace $ws5
 assign [app_id="org.mozilla.Thunderbird"] workspace $ws5
 assign [app_id="Zotero"] workspace $ws7
+assign [class="Discord"] workspace $ws8
 assign [class="discord"] workspace $ws8
 assign [class="Spotify"] workspace $ws8
 
